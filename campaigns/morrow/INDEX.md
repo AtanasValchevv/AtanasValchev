@@ -1,0 +1,47 @@
+# MORROW: campaign index
+
+> ⚠ FICTIONAL BRAND, portfolio spec work. Render queue (hand-off to Claude chat): [MORROW — Render Queue](https://claude.ai/artifact/4d6tLHidZqobWYLGfwnpXe)
+
+Status key: **FINISHED MEDIA** (generated and inspected) · **PREPARATION** (on paper) · **AWAITING RENDER** (prompt final) · **BLOCKED**
+
+## Finished media (inspected)
+| ID | Asset | Job ID | Verdict |
+|---|---|---|---|
+| P1 | Product hero, unlit (1:1) | d5cdb9ba-ffbf-4b21-a28a-c252be485bdd | PASS, locked |
+| P2 | Product hero, lit gold (1:1) | a35f9dcb-aee8-47d9-b4a2-324895461d5f | PASS, locked |
+| N1 | Nell portrait (3:4) | ab335c32-e747-401c-a94f-6e28ae60c622 | PASS, locked |
+| N2 | Nell character sheet (16:9) | a250a0c0-9a17-46b7-a6bf-56cbd9669190 | PASS, locked (avoid close hand shots) |
+| L1 | Bedroom night plate v1 | 856f3448-40bb-4aa8-b8e2-3543f811a041 | FAIL: curtain open (story needs it closed) |
+| L1W | Bedroom full-light plate v1 | 89e332c6-2292-42fb-a52a-4e04da1eb995 | FAIL: room barely brightens |
+
+## Awaiting render
+| ID | Asset | Where |
+|---|---|---|
+| L1b, L1Wb | Bedroom plates, fixed | Render Queue, Round 1b (READY) |
+| Flagship "The Curtain" 8 shots | 30 s cinematic | `05_production/flagship-the-curtain.md`; Round 2 unlocks after 1b passes and review round 1 |
+| UGC, Perf #1, Perf #2 | Videos | `05_production/other-videos.md` (after flagship passes) |
+| S1–S6 | 4:5 statics | `05_production/statics-prompts.md` |
+
+## Preparation (on paper)
+| Stage | File |
+|---|---|
+| Brief, product facts, decisions | `00_brief/` |
+| Research | `01_research/research.md` |
+| Directions (wave 1) | `02_directions/directions.md` |
+| Directions (wave 2) | `02_directions/wave-2.md` (in progress) |
+| Static copy | `03_statics/statics-copy.md` |
+| Scripts, captions, headlines | `04_scripts/` |
+| Production package | `05_production/` |
+| Reviews | `06_review/` |
+
+## Open items / blockers
+- Original Claude chat with course materials: **not provided**, so course principles are missing from `studio/`.
+- "Out of Focus" (Perf #1): claims on hold until the Sleep Foundation sleep-inertia page is checked directly.
+- Higgsfield unlimited works only in Claude chat / Cowork. Trial ends 2 Dec 16:28 Berlin (auto-renews at 94.80 EUR unless cancelled; the user's decision).
+- Music: commercially licensed library track needed (not generated).
+
+## Next actions
+1. Inspect L1b / L1Wb → lock the room.
+2. Apply the flagship review fixes → write Round 2 (flagship shots) as READY.
+3. Render → inspect the flagship (frames, cuts, audio) → revise (≤2 rounds).
+4. Then the other videos and statics, then wave 2.
