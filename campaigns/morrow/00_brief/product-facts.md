@@ -18,6 +18,8 @@
 - Optional gentle sound at the end of the sunrise (it can also be silent, light only)
 - USB-C powered, cable exits from the back
 - No screen in the bedroom
+- Sunset mode (decided 2026-12-01): starts on a schedule set in the app, or by pressing the brass dial in once. It dims gradually and ends fully off. No sunset duration is stated in ads.
+- Optional end-of-sunrise sound (decided 2026-12-01): a soft, low chime or a recorded natural sound (e.g. distant birds). Never a beep. Can be off (light only).
 
 ## Claims policy
 - ✅ OK: describes what the light does (gets brighter gradually, wakes you with light instead of noise, no screen, looks like an object not a gadget).

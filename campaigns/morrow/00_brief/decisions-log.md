@@ -22,3 +22,4 @@
 | 2026-12-01 | W2-1 "Mum" appears as hands only; new refs K1 (kraft box) and M1 (hands) | Lead producer (CD proposal) | Avoids a second face and lip sync |
 | 2026-12-01 | No sunset duration is stated in any ad until product-facts defines one | Lead producer | Claims discipline |
 | 2026-12-01 | Review round 1 (flagship) fixes all accepted; sunrise super moves to the curtain reveal (19.6–22.2) | Lead producer | Makes the reveal the punchline |
+| 2026-12-01 | Wave 2 script changes accepted (W2-1 end line "For someone up in the dark.", W2-3 card 5 "Make you fumble."); W2-2 last frame matches flagship shot 2 (lamp off = night passing). Sunset mode and end-of-sunrise sound defined in product-facts | Lead producer | Copy limits; claims accuracy |
