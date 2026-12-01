@@ -13,12 +13,16 @@ Status key: **FINISHED MEDIA** (generated and inspected) · **PREPARATION** (on 
 | N2 | Nell character sheet (16:9) | a250a0c0-9a17-46b7-a6bf-56cbd9669190 | PASS, locked (avoid close hand shots) |
 | L1 | Bedroom night plate v1 | 856f3448-40bb-4aa8-b8e2-3543f811a041 | FAIL: curtain open (story needs it closed) |
 | L1W | Bedroom full-light plate v1 | 89e332c6-2292-42fb-a52a-4e04da1eb995 | FAIL: room barely brightens |
+| L1b | Bedroom night plate, curtain closed | f43e66b3-bcec-45f5-a158-6cfff134b39a | PASS, locked |
+| L1Wb | Bedroom full warm light | 7bba3442-1ef8-45be-a0a1-ae5bbbaa6c91 | PASS, locked |
+| F1 | Flagship shot 1 start frame | b4011229-8098-4b18-8307-792a3877793b | PASS |
+| F2 | Flagship shot 1 end frame | 3c036bf4-5d0a-4beb-bc24-fca66d3ae88a | FAIL: brass dial vanishes vs F1 (continuity); redo as F2b |
 
 ## Awaiting render
 | ID | Asset | Where |
 |---|---|---|
-| L1b, L1Wb | Bedroom plates, fixed | Render Queue, Round 1b (READY) |
-| Flagship "The Curtain" 8 shots | 30 s cinematic | `05_production/flagship-the-curtain.md`; Round 2 unlocks after 1b passes and review round 1 |
+| F2b, F3–F12 | Flagship start/end frames | Render Queue, Round 2 (READY) |
+| F13–F20 | Flagship video clips (Seedance 2.0) | Unlock per shot once its frames pass |
 | UGC, Perf #1, Perf #2 | Videos | `05_production/other-videos.md` (after flagship passes) |
 | S1–S6 | 4:5 statics | `05_production/statics-prompts.md` |
 
