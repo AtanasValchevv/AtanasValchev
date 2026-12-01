@@ -17,12 +17,18 @@ Status key: **FINISHED MEDIA** (generated and inspected) · **PREPARATION** (on 
 | L1Wb | Bedroom full warm light | 7bba3442-1ef8-45be-a0a1-ae5bbbaa6c91 | PASS, locked |
 | F1 | Flagship shot 1 start frame | b4011229-8098-4b18-8307-792a3877793b | PASS |
 | F2 | Flagship shot 1 end frame | 3c036bf4-5d0a-4beb-bc24-fca66d3ae88a | FAIL: brass dial vanishes vs F1 (continuity); redo as F2b |
+| F2b | Shot 1 end frame (redo) | 5bb574d9-fad9-464c-9f7e-0b2c0dcd68a4 | PASS |
+| F3 | Shot 2 start frame | e36a9bc0-239d-40f1-8461-8207d5085cbe | PASS |
+| F4 | Shot 3 start frame | 81444413-d0f9-4050-a9a0-c99175ae991c | PASS |
+| F6 | Shot 4 start frame | 1e65114c-bd09-4ff8-8605-efb607846f99 | PASS |
+| F7 | Shot 5 start frame (hand on dial) | 346f859a-7bb2-4545-8f73-d49f8310b507 | PASS |
 
 ## Awaiting render
 | ID | Asset | Where |
 |---|---|---|
 | F2b, F3–F12 | Flagship start/end frames | Render Queue, Round 2 (READY) |
-| F13–F20 | Flagship video clips (Seedance 2.0) | Unlock per shot once its frames pass |
+| F13, F14, F16 | Flagship video clips, shots 1, 2, 4 | Render Queue, Round 3 (READY) |
+| F15, F17–F20 | Remaining flagship clips | Unlock once F5, F8–F12 pass |
 | UGC, Perf #1, Perf #2 | Videos | `05_production/other-videos.md` (after flagship passes) |
 | S1–S6 | 4:5 statics | `05_production/statics-prompts.md` |
 
