@@ -5,6 +5,9 @@
 Status key: **FINISHED MEDIA** (generated and inspected) · **PREPARATION** (on paper) · **AWAITING RENDER** (prompt final) · **BLOCKED**
 
 ## Finished media (inspected)
+
+**Flagship rough cut v1** (30 s, 1080×1920, 24 fps, picture + text, no music): https://d2ol7oe51mr4n9.cloudfront.net/user_3AIgCd2HbW25vWN0Ma10sKgPyrH/f8afe7c4-4553-457b-b128-561699345c8e.mp4 — real clips for shots 1, 3, 5, 6, 8; approved stills hold shots 2, 4, 7 until F14, F16, F19 render. Built with `studio/tools/assemble_cut.sh` from `05_production/flagship-roughcut-v1.tsv` + `flagship-supers.tsv`.
+
 | ID | Asset | Job ID | Verdict |
 |---|---|---|---|
 | P1 | Product hero, unlit (1:1) | d5cdb9ba-ffbf-4b21-a28a-c252be485bdd | PASS, locked |
@@ -32,6 +35,7 @@ Status key: **FINISHED MEDIA** (generated and inspected) · **PREPARATION** (on 
 | F15 | **Video** shot 3, dolly (6 s, 720p, 24 fps) | d43cdcb7-aa25-43f5-8381-96d3875a768f | PASS (frame sheet) |
 | F17 | **Video** shot 5, dial turn (4 s) | a04f0d4b-3be6-4fa1-a8bf-3822f3dccfcf | PASS (frame sheet) |
 | F18 | **Video** shot 6, curtain (5 s) | 44ffed59-0a67-448d-80ac-c07e3f78f18b | PASS (trousers read plain grey, not striped) |
+| F13 | **Video** shot 1, ember grows (4 s) | b6c92e62-4617-4cca-93c1-0a34bbd66345 | PASS (frame sheet) |
 | F20 | **Video** shot 8, hero push-in (5 s) | 87096ce3-8c59-4312-b1c5-1017af0b963e | PASS (engraving stable at 0.2/2.5/4.9 s) |
 
 ## Awaiting render
@@ -39,7 +43,8 @@ Status key: **FINISHED MEDIA** (generated and inspected) · **PREPARATION** (on 
 |---|---|---|
 | F2b, F3–F12 | Flagship start/end frames | Render Queue, Round 2 (READY) |
 | F13, F14, F16 | Flagship video clips, shots 1, 2, 4 | Render Queue, Round 3 (READY) |
-| F13, F14, F16, F19 | Clips for shots 1, 2, 4, 7 | Render Queue, Round 3 (READY; F13/F14/F16 were skipped overnight) |
+| F14, F16, F19 | Clips for shots 2, 4, 7 | Render Queue, Round 3 (READY) |
+| Music | Licensed track for the flagship | BLOCKED: needs a licensed library (user's account) |
 | UGC, Perf #1, Perf #2 | Videos | `05_production/other-videos.md` (after flagship passes) |
 | S1–S6 | 4:5 statics | `05_production/statics-prompts.md` |
 

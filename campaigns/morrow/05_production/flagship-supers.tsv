@@ -1,7 +1,8 @@
 # start end y_px size_px font text   (1080x1920 frame; safe zone y 269-1536)
-0 4.2 1230 46 sans 06:00
-11.6 13.2 1230 46 sans 06:30
-19.6 22.2 1230 42 sans London sunrise: 08:04
-26.4 30.0 600 64 serif Morning shows up
-26.4 30.0 680 64 serif before you do.
-27.2 30.0 800 34 mark M O R R O W
+# v1 (after rough cut v0 inspection): time cards 46->76 px; end line + wordmark moved up off the lit dome
+0 4.2 1230 76 sans 06:00
+11.6 13.2 1230 76 sans 06:30
+19.6 22.2 1230 64 sans London sunrise: 08:04
+26.4 30.0 380 72 serif Morning shows up
+26.4 30.0 468 72 serif before you do.
+27.2 30.0 590 38 mark M O R R O W
