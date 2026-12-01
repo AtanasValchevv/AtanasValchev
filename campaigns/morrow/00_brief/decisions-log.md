@@ -17,3 +17,7 @@
 | 2026-12-01 | Subtraction music 120 BPM, removals on the beat | Lead producer (production proposal) | 1.0 s removal rhythm doesn't fit 100 BPM |
 | 2026-12-01 | Export all videos at 1080×1920, **24 fps** (matching Seedance source) | Lead producer | Avoids judder from 24→30 fps conversion on slow tracks |
 | 2026-12-01 | Product reference locked: P1 `d5cdb9ba-ffbf-4b21-a28a-c252be485bdd`, P2 `a35f9dcb-aee8-47d9-b4a2-324895461d5f`; Nell face: N1 `ab335c32-e747-401c-a94f-6e28ae60c622` | Lead producer | Inspected PASS (engraving, geometry, realism) |
+| 2026-12-01 | Wave 2 approved for preparation: W2-2 "It Leaves Slowly, Too" (sunset mode, wave-2 flagship), W2-1 "06:30" (gifting), W2-3 "Small Print" (carousel). Renders stay behind the flagship gate | Lead producer | Broadens portfolio; W2-2 reuses locked refs |
+| 2026-12-01 | Nell's alarm = 06:30 (06:00 sunrise start + 30 min) | Lead producer (CD proposal) | Consistency across flagship, UGC, W2-1 |
+| 2026-12-01 | W2-1 "Mum" appears as hands only; new refs K1 (kraft box) and M1 (hands) | Lead producer (CD proposal) | Avoids a second face and lip sync |
+| 2026-12-01 | No sunset duration is stated in any ad until product-facts defines one | Lead producer | Claims discipline |
