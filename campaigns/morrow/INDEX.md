@@ -28,14 +28,18 @@ Status key: **FINISHED MEDIA** (generated and inspected) · **PREPARATION** (on 
 | F10 | Shot 6 end frame (curtain open, night) | 6d6d6eef-71b3-4447-baf7-b5d126a61e01 | PASS |
 | F11 | Shot 7 start frame | cb579ec6-6389-449e-a185-8cca20c42c21 | FAIL: crouching pose (knee in frame), face gaunter than N1; redo F11b |
 | F12 | Shot 8 hero frame / still | d454cff1-3076-4292-92cf-0e53fb000729 | PASS |
+| F11b | Shot 7 start frame (redo) | 98ac22cf-eaf4-4d19-a42c-6aaa19b64439 | PASS |
+| F15 | **Video** shot 3, dolly (6 s, 720p, 24 fps) | d43cdcb7-aa25-43f5-8381-96d3875a768f | PASS (frame sheet) |
+| F17 | **Video** shot 5, dial turn (4 s) | a04f0d4b-3be6-4fa1-a8bf-3822f3dccfcf | PASS (frame sheet) |
+| F18 | **Video** shot 6, curtain (5 s) | 44ffed59-0a67-448d-80ac-c07e3f78f18b | PASS (trousers read plain grey, not striped) |
+| F20 | **Video** shot 8, hero push-in (5 s) | 87096ce3-8c59-4312-b1c5-1017af0b963e | PASS (engraving stable at 0.2/2.5/4.9 s) |
 
 ## Awaiting render
 | ID | Asset | Where |
 |---|---|---|
 | F2b, F3–F12 | Flagship start/end frames | Render Queue, Round 2 (READY) |
 | F13, F14, F16 | Flagship video clips, shots 1, 2, 4 | Render Queue, Round 3 (READY) |
-| F11b, F15, F17, F18, F20 | Shot 7 frame redo + clips for shots 3, 5, 6, 8 | Render Queue, Round 3 (READY) |
-| F19 | Shot 7 clip | Unlocks after F11b passes |
+| F13, F14, F16, F19 | Clips for shots 1, 2, 4, 7 | Render Queue, Round 3 (READY; F13/F14/F16 were skipped overnight) |
 | UGC, Perf #1, Perf #2 | Videos | `05_production/other-videos.md` (after flagship passes) |
 | S1–S6 | 4:5 statics | `05_production/statics-prompts.md` |
 
