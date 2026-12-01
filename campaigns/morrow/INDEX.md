@@ -22,13 +22,20 @@ Status key: **FINISHED MEDIA** (generated and inspected) · **PREPARATION** (on 
 | F4 | Shot 3 start frame | 81444413-d0f9-4050-a9a0-c99175ae991c | PASS |
 | F6 | Shot 4 start frame | 1e65114c-bd09-4ff8-8605-efb607846f99 | PASS |
 | F7 | Shot 5 start frame (hand on dial) | 346f859a-7bb2-4545-8f73-d49f8310b507 | PASS |
+| F5 | Shot 3 end frame | 66f002fc-c433-40bc-b0d1-561639c04e42 | PASS |
+| F8 | Shot 5 end frame (dial turned, white) | 4d2633f8-e6b7-4223-a7c0-30c7a49e97c1 | PASS |
+| F9 | Shot 6 start frame | b8d8fc91-c4d9-4de6-910c-506efffca853 | PASS |
+| F10 | Shot 6 end frame (curtain open, night) | 6d6d6eef-71b3-4447-baf7-b5d126a61e01 | PASS |
+| F11 | Shot 7 start frame | cb579ec6-6389-449e-a185-8cca20c42c21 | FAIL: crouching pose (knee in frame), face gaunter than N1; redo F11b |
+| F12 | Shot 8 hero frame / still | d454cff1-3076-4292-92cf-0e53fb000729 | PASS |
 
 ## Awaiting render
 | ID | Asset | Where |
 |---|---|---|
 | F2b, F3–F12 | Flagship start/end frames | Render Queue, Round 2 (READY) |
 | F13, F14, F16 | Flagship video clips, shots 1, 2, 4 | Render Queue, Round 3 (READY) |
-| F15, F17–F20 | Remaining flagship clips | Unlock once F5, F8–F12 pass |
+| F11b, F15, F17, F18, F20 | Shot 7 frame redo + clips for shots 3, 5, 6, 8 | Render Queue, Round 3 (READY) |
+| F19 | Shot 7 clip | Unlocks after F11b passes |
 | UGC, Perf #1, Perf #2 | Videos | `05_production/other-videos.md` (after flagship passes) |
 | S1–S6 | 4:5 statics | `05_production/statics-prompts.md` |
 
