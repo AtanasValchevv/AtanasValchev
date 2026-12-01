@@ -11,3 +11,9 @@
 | 2026-11-30 | Only two light sources in A and C videos (MORROW + one street lamp) | Lead producer (CD proposal) | Motivated lighting; avoid the AI golden-hour look (§5) |
 | 2026-11-30 | All on-image/on-screen text is added in the edit (CapCut/Figma), never generated | Lead producer (CD proposal) | Avoids garbled AI text |
 | 2026-11-30 | UK ASA claims rules applied by default | Lead producer | Strictest relevant; research flagged ASA rulings in the category |
+| 2026-12-01 | Street lamp = cool-white LED (not sodium); scripts to be updated | Lead producer (production proposal) | Keeps the night-blue vs ember contrast; plausible for London |
+| 2026-12-01 | Bedside table = pale oak | Lead producer (production proposal) | Walnut base stays readable against it |
+| 2026-12-01 | Flagship shot 3 track reversed (table → coat), moving with the light | Lead producer (production proposal) | Motivated camera move |
+| 2026-12-01 | Subtraction music 120 BPM, removals on the beat | Lead producer (production proposal) | 1.0 s removal rhythm doesn't fit 100 BPM |
+| 2026-12-01 | Export all videos at 1080×1920, **24 fps** (matching Seedance source) | Lead producer | Avoids judder from 24→30 fps conversion on slow tracks |
+| 2026-12-01 | Product reference locked: P1 `d5cdb9ba-ffbf-4b21-a28a-c252be485bdd`, P2 `a35f9dcb-aee8-47d9-b4a2-324895461d5f`; Nell face: N1 `ab335c32-e747-401c-a94f-6e28ae60c622` | Lead producer | Inspected PASS (engraving, geometry, realism) |
