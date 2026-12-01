@@ -28,7 +28,7 @@ Story test: A transforms a room, B refuses to transform a person, C/D explain an
 | # | Time | Shot | Purpose |
 |---|---|---|---|
 | 1 | 0–2.5 | Macro: ember wakes inside the opal dome | Hook; the protagonist is born |
-| 2 | 2.5–6 | Wide, low, from the bedroom corner: tiny amber dome on the nightstand, Nell a shape under the duvet, window blue-black with a sodium street lamp. Super "Sunrise: 08:04." | Setup + tension: it is night |
+| 2 | 2.5–6 | Wide, low, from the bedroom corner: tiny amber dome on the nightstand, Nell a shape under the duvet, window blue-black with a cool-white LED street lamp. (Sunrise super moved to the curtain reveal, review round 1.) | Setup + tension: it is night |
 | 3 | 6–11 | Slow lateral track that follows the edge of the light across the wall: yesterday's coat on a chair, a water glass catching amber, a book face-down | The light "gets the room ready"; the camera moves because the light moves |
 | 4 | 11–14.5 | Close, pillow height: warm gold reaches Nell's cheek; her eyes open, unstartled. No sound. | Change: woken by light, not noise |
 | 5 | 14.5–17.5 | Insert: her hand finds the brass dial, turns it one notch; the dome swells to warm white | Product as the hinge; the only interaction |

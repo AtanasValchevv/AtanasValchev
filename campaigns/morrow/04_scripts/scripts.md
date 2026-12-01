@@ -17,13 +17,13 @@
 **First line:** none spoken. The first *read* line is the super "06:00".
 **Spoken words:** 0 · **words/s:** 0 (no VO by design; the story is told by light and three supers).
 **On-screen words total:** 11 over 30 s (4 cards).
-**Character / location:** "Nell" (early 30s) in the one-bed flat, per the proposed shared casting. Two light sources only: MORROW and the sodium street lamp outside.
+**Character / location:** "Nell" (early 30s) in the one-bed flat, per the proposed shared casting. Two light sources only: MORROW and the cool-white LED street lamp outside.
 
 | Time (s) | Visual | Spoken / VO | On-screen text | Sound |
 |---|---|---|---|---|
 | 0.0–0.4 | Macro on the frosted opal dome, off-state, almost black. A single ember point is already visible low inside the glass (frame 1 is not pure black, so it reads as an image in the feed). | — | — | Room tone. A radiator tick at 0.2. |
 | 0.4–2.5 | The ember point blooms slowly, warm at the bottom, fading upward through the glass. Slight focus breathe. | — | "06:00" (small, centered, lower-middle, fades in 0.4, out 2.3) | Second radiator tick at 1.6. Faint distant car swish. |
-| 2.5–6.0 | CUT. Wide, low, from the bedroom corner. A tiny amber dome on the walnut nightstand. Nell is a shape under the duvet. Window: blue-black night, sodium street lamp glow, dark building opposite. Yesterday's coat on the chair. Locked-off. | — | "London sunrise: 08:04" (fades in 3.0, holds to 5.6) | Room tone. A far-off bus passes at 4.5. |
+| 2.5–6.0 | CUT. Wide, low, from the bedroom corner. A tiny amber dome on the walnut nightstand. Nell is a shape under the duvet. Window: blue-black night, cool-white LED street lamp glow, dark building opposite. Yesterday's coat on the chair. Locked-off. | — | — (sunrise super moved to 19.6–22.2 per review round 1; "06:00" holds 0.0–4.2) | Room tone. A far-off bus passes at 4.5. |
 | 6.0–11.0 | CUT. Slow lateral track along the wall, following the edge of the amber light as it spreads: the coat on the chair, a water glass catching amber, a book face-down, a phone cable trailing off the nightstand edge. The light shifts amber → warm gold during the move. | — | — | **Music in at 6.0**: felt piano, single notes, slow. Soft cloth rustle at 9.5 (Nell shifts). |
 | 11.0–14.5 | CUT. Close, pillow height. Warm gold reaches Nell's cheek. At 12.5 her eyes open, unstartled. She blinks once and looks toward the light, not at the camera. | — | "06:30" (small, lower-middle, 11.6–13.2) | Piano continues, no new notes 12.0–13.0 so the eyes-open moment is quiet. No alarm. |
 | 14.5–17.5 | CUT. Insert, side angle. Her hand comes into frame, finds the knurled brass dial on the walnut base, turns it one notch right. At 15.0 the dome swells from gold to soft warm white; the engraved MORROW on the base catches the light. | — | — | Dial foley: a small, dry knurled click at 14.9. **Piano swells at 15.0** on the light change. |

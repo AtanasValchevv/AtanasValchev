@@ -21,3 +21,4 @@
 | 2026-12-01 | Nell's alarm = 06:30 (06:00 sunrise start + 30 min) | Lead producer (CD proposal) | Consistency across flagship, UGC, W2-1 |
 | 2026-12-01 | W2-1 "Mum" appears as hands only; new refs K1 (kraft box) and M1 (hands) | Lead producer (CD proposal) | Avoids a second face and lip sync |
 | 2026-12-01 | No sunset duration is stated in any ad until product-facts defines one | Lead producer | Claims discipline |
+| 2026-12-01 | Review round 1 (flagship) fixes all accepted; sunrise super moves to the curtain reveal (19.6–22.2) | Lead producer | Makes the reveal the punchline |
